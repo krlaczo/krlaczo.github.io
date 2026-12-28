@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>HulladékApp – Hulladékszállítási naptár</title>
-    <meta name="description" content="HulladékApp – Hulladékszállítási naptár alkalmazás Androidra">
+    <meta name="description" content="HulladékApp – Hulladékszállítási naptár alkalmazás Androidra és iPhone-ra">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,300;0,400;0,500;0,700;1,400&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet">
@@ -54,6 +54,12 @@
         .feature-icon { font-size: 32px; margin-bottom: 16px; }
         .feature-card h3 { font-size: 17px; font-weight: 700; margin-bottom: 8px; }
         .feature-card p { font-size: 14px; color: var(--text-muted); line-height: 1.6; }
+        .iphone-start { display: flex; gap: 28px; align-items: center; background: var(--surface); border-radius: var(--radius); box-shadow: var(--shadow); padding: 24px; margin-bottom: 28px; }
+        .iphone-start img { flex-shrink: 0; } .iphone-start p { margin-bottom: 18px; }
+        .iphone-steps { display: flex; gap: 16px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 4px 4px 16px; }
+        .iphone-steps img { width: 270px; height: auto; flex-shrink: 0; border-radius: var(--radius); box-shadow: var(--shadow); scroll-snap-align: start; }
+        @media (max-width: 600px) { .iphone-start { flex-direction: column; text-align: center; } .iphone-start .btn-primary { font-size: 13px; padding: 12px 18px; } }
+        #iphone { scroll-margin-top: 40px; }
         .waste-section { background: var(--primary); color: white; padding: 80px 24px; }
         .waste-inner { max-width: 1000px; margin: 0 auto; }
         .waste-inner .section-label { color: var(--primary-light); }
@@ -115,6 +121,7 @@
             <span data-lang="de" class="inline-lang">Im Google Play Store</span>
             <span data-lang="en" class="inline-lang">Get it on Google Play</span>
         </a>
+        <a href="#iphone" class="btn-primary">📱 <span data-lang="hu" class="active inline-lang">iPhone-ra</span><span data-lang="de" class="inline-lang">Fürs iPhone</span><span data-lang="en" class="inline-lang">For iPhone</span></a>
         <a href="https://buymeacoffee.com/krlaczo?l=en" id="donate-btn" class="btn-donate" target="_blank">
             ☕
             <span data-lang="hu" class="active inline-lang">Támogass egy kávéval</span>
@@ -191,6 +198,21 @@
             <p data-lang="en">The home screen shows the next collection date immediately.</p>
         </div>
     </div>
+</section>
+
+<section class="section" id="iphone">
+    <p class="section-label">iPhone</p>
+    <h2><span data-lang="hu" class="active inline-lang">HulladékApp iPhone-ra</span><span data-lang="de" class="inline-lang">HulladékApp fürs iPhone</span><span data-lang="en" class="inline-lang">HulladékApp for iPhone</span></h2>
+    <div class="iphone-start">
+        <img src="iphone/qr.svg" width="180" height="180" alt="QR: hulladekapp.pages.dev">
+        <div>
+            <p><span data-lang="hu" class="active inline-lang">Olvasd be a kódot a kamerával, vagy nyisd meg az oldalt a Safariban, és add a Főképernyőhöz. App Store nem kell hozzá.</span><span data-lang="de" class="inline-lang">Scanne den Code mit der Kamera oder öffne die Seite in Safari und lege sie auf den Home-Bildschirm. Der App Store ist dafür nicht nötig.</span><span data-lang="en" class="inline-lang">Scan the code with your camera or open the page in Safari and add it to your Home Screen. No App Store needed.</span></p>
+            <a href="https://hulladekapp.pages.dev" class="btn-primary"><span data-lang="hu" class="active inline-lang">Megnyitás</span><span data-lang="de" class="inline-lang">Öffnen</span><span data-lang="en" class="inline-lang">Open</span> · hulladekapp.pages.dev</a>
+        </div>
+    </div>
+    <div data-lang="hu" class="active"><div class="iphone-steps"><img src="iphone/hu-1.webp" width="648" height="810" loading="lazy" alt="1. lépés"><img src="iphone/hu-2.webp" width="648" height="810" loading="lazy" alt="2. lépés"><img src="iphone/hu-3.webp" width="648" height="810" loading="lazy" alt="3. lépés"><img src="iphone/hu-4.webp" width="648" height="810" loading="lazy" alt="4. lépés"><img src="iphone/hu-5.webp" width="648" height="810" loading="lazy" alt="5. lépés"></div></div>
+    <div data-lang="de"><div class="iphone-steps"><img src="iphone/de-1.webp" width="648" height="810" loading="lazy" alt="1. Schritt"><img src="iphone/de-2.webp" width="648" height="810" loading="lazy" alt="2. Schritt"><img src="iphone/de-3.webp" width="648" height="810" loading="lazy" alt="3. Schritt"><img src="iphone/de-4.webp" width="648" height="810" loading="lazy" alt="4. Schritt"><img src="iphone/de-5.webp" width="648" height="810" loading="lazy" alt="5. Schritt"></div></div>
+    <div data-lang="en"><div class="iphone-steps"><img src="iphone/en-1.webp" width="648" height="810" loading="lazy" alt="1. step"><img src="iphone/en-2.webp" width="648" height="810" loading="lazy" alt="2. step"><img src="iphone/en-3.webp" width="648" height="810" loading="lazy" alt="3. step"><img src="iphone/en-4.webp" width="648" height="810" loading="lazy" alt="4. step"><img src="iphone/en-5.webp" width="648" height="810" loading="lazy" alt="5. step"></div></div>
 </section>
 
 <section class="waste-section">
